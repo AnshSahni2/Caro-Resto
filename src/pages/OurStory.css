@@ -1,0 +1,139 @@
+/* ─── Our Story ─────────────────────────────────────────────────────────────── */
+
+/* Opening */
+.story-opening {
+  padding: 52px 0 48px;
+  background: var(--bg);
+}
+.story-opening-grid {
+  display: grid; grid-template-columns: 1fr 1.1fr;
+  gap: 48px; align-items: center;
+}
+.story-since {
+  font-size: 0.7rem; font-weight: 700;
+  letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--primary); margin-bottom: 14px;
+}
+.story-headline {
+  font-family: var(--font-serif);
+  font-size: 2.4rem; font-weight: 700;
+  color: var(--text-dark); line-height: 1.2;
+  margin-bottom: 20px;
+}
+.story-intro { font-size: 0.9rem; color: var(--text-body); line-height: 1.8; }
+
+.story-opening-img-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+.story-opening-img {
+  width: 100%; aspect-ratio: 4/3; object-fit: cover;
+  transition: transform .5s;
+}
+.story-opening-img-card:hover .story-opening-img { transform: scale(1.03); }
+.story-img-caption {
+  padding: 10px 16px;
+  font-size: 0.62rem; font-weight: 700;
+  letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--text-light); text-align: right;
+}
+
+/* Family Recipe */
+.story-recipe-section {
+  background: var(--bg-warm);
+  border-top: 1px solid var(--border-light);
+  border-bottom: 1px solid var(--border-light);
+  padding: 60px 0;
+}
+.story-recipe-grid {
+  display: grid; grid-template-columns: 1.1fr 0.9fr;
+  gap: 48px; align-items: start;
+}
+.story-recipe-title {
+  font-family: var(--font-serif);
+  font-size: 1.85rem; font-weight: 700;
+  color: var(--text-dark); margin-bottom: 20px;
+}
+.story-recipe-body { font-size: 0.88rem; color: var(--text-body); line-height: 1.8; margin-bottom: 14px; }
+.story-recipe-body:last-child { margin-bottom: 0; }
+
+.story-recipe-imgs { display: flex; flex-direction: column; gap: 10px; }
+.story-portrait {
+  width: 100%; aspect-ratio: 4/3;
+  object-fit: cover; object-position: top;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+}
+.story-recipe-small-imgs { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.story-small-img {
+  width: 100%; aspect-ratio: 1; object-fit: cover;
+  border-radius: 8px; box-shadow: var(--shadow-sm);
+  transition: transform .4s;
+}
+.story-small-img:hover { transform: scale(1.03); }
+
+/* Values */
+.story-values-section { padding: 56px 0; background: var(--bg); }
+.story-values-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+
+.story-value-card {
+  border-radius: var(--radius); padding: 30px 30px;
+  transition: box-shadow .2s, transform .2s;
+}
+.story-value-card:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
+.story-value-card--salmon { background: var(--salmon); }
+.story-value-card--tan    { background: var(--cream-mid); }
+
+.value-icon {
+  width: 44px; height: 44px;
+  border-radius: 10px; background: var(--primary);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.1rem; margin-bottom: 16px;
+}
+.value-icon--charcoal { background: var(--charcoal); }
+.value-title { font-family: var(--font-serif); font-size: 1.2rem; font-weight: 700; color: var(--text-dark); margin-bottom: 12px; }
+.value-body  { font-size: 0.85rem; color: var(--text-body); line-height: 1.78; }
+
+/* Testimonials */
+.story-testimonials-section { background: var(--cream-mid); padding: 60px 0; }
+
+.testimonials-header { text-align: center; margin-bottom: 36px; }
+.testimonials-title {
+  font-family: var(--font-serif);
+  font-size: 1.85rem; font-weight: 700;
+  color: var(--text-dark); margin-bottom: 4px;
+}
+.testimonials-sub {
+  font-size: 0.62rem; font-weight: 700;
+  letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--text-light);
+}
+
+.testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+
+.testimonial-card {
+  background: var(--bg-warm);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius);
+  padding: 24px 22px;
+  display: flex; flex-direction: column; gap: 16px;
+  transition: box-shadow .2s, transform .2s;
+}
+.testimonial-card:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
+
+.testimonial-quote-icon {
+  font-family: var(--font-serif);
+  font-size: 2.6rem; color: var(--cream-dark);
+  line-height: 0.65; display: block;
+}
+.testimonial-text  { font-size: 0.84rem; color: var(--text-body); line-height: 1.75; flex: 1; }
+.testimonial-author { display: flex; align-items: center; gap: 10px; }
+.testimonial-avatar {
+  width: 36px; height: 36px; border-radius: 50%;
+  background: var(--primary); color: var(--white);
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 700; font-size: 0.9rem; flex-shrink: 0;
+}
+.testimonial-name { font-weight: 700; font-size: 0.85rem; color: var(--text-dark); }
